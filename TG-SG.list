@@ -1,0 +1,8 @@
+# Telegram SG — 新加坡（DC5）
+# 依据 core.telegram.org/resources/cidr.txt，按香港/德国/美国三地 ping 实测归属（2026-11-04）
+# 格式：Surge/Egern 规则集（不含策略），每行一条
+IP-CIDR,91.108.16.0/21,no-resolve
+IP-CIDR,91.108.56.0/23,no-resolve
+IP-CIDR,149.154.168.0/22,no-resolve
+IP-CIDR6,2001:b28:f23c::/48,no-resolve
+IP-CIDR6,2001:b28:f23f::/48,no-resolve
